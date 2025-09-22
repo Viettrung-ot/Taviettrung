@@ -1,0 +1,2 @@
+# Taviettrung
+Setting up git
